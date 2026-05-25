@@ -1,0 +1,12 @@
+{
+  "name": "Companion for Cyberpunk Red",
+  "version": "0.0.1",
+  "manifest_version": 1,
+  "action": {
+    "title": "Companion for Cyberpunk Red",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "height": 600,
+    "width": 400
+  }
+}
